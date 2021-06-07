@@ -33,12 +33,6 @@ yourcreatedfolder/
 
 Pax has a comprehensive command reference viewable by `./pax --help` or `./pax <command> --help`.
 
-- Judging from the fact that you have a modpack with 0 mods in it, you probably want to add some.
-  - Use `./pax add <modname>` to search for a mod with the given name and add it.
-  - Use `./pax ls` command to view currently installed mods.
-  - Use `./pax remove <modname>` to search for an installed mod with the given name and uninstall it.
-- Since mods are constantly being updated, pax is also able to watch for updates and install them.
-  - Use `./pax update <modname>` to search for an installed mod with the given name and update it to the newest compatible version.
-  - Use `./pax upgrade` to update ALL installed mods to their newest compatible version.
+- **If you want to list/add/remove/update mods**, check out the page on [Managing mods](https://github.com/froehlichA/pax/wiki/Managing-mods).
 - In order to get your pack out into the world, you'll need to export it to a `.zip` file.
   - Use `./pax export` for that. The `.zip` file you'll find in `.out/` can be uploaded to Curseforge or used in any launcher that supports importing `.zip` files.
