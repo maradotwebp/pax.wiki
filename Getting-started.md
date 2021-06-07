@@ -2,7 +2,7 @@
 
 # Creating your modpack
 
-The first thing you wanna do with pax is choosing a location where you will store your modpack. Create a new folder and drop your downloaded version of Pax in there, so your directory structure looks like this:
+The first thing you wanna do with pax is choosing a location where you will store your modpack. Create a new folder and drop your downloaded version of Pax in there (get the latest release [here](https://github.com/froehlichA/pax/releases/latest)), so your directory structure looks like this:
 
 ```
 yourcreatedfolder/
