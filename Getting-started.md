@@ -9,6 +9,8 @@ yourcreatedfolder/
 └── pax (or pax.exe under Windows)
 ```
 
+**If you're on Windows, you also might want to download the SSL certificate from [here](https://curl.se/ca/cacert.pem) and drop it into the folder next to PAX.**
+
 Depending on whether you'd like to start fresh or already have a modpack you'd like to edit, there are two actions you can take:
 
 - **If you want to create a new modpack**, execute the `./pax init` command.
