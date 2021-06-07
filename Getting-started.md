@@ -13,6 +13,7 @@ Depending on whether you'd like to start fresh or already have a modpack you'd l
 
 - **If you want to create a new modpack**, execute the `./pax init` command.
   - Pax will ask to confirm your action and to choose your modpack name, the name of the author, the modpack version (can be any version number, for example `1.0.0`) and the minecraft version (the version this pack is compatible with).
+  - If you want to create a Fabric modpack instead of a Forge one, you can append the `--loader fabric` argument to your command to automatically install [Jumploader](https://www.curseforge.com/minecraft/mc-mods/jumploader).
 - **If you already have a modpack you'd like to modify**, execute the `./pax import <file>` command.
   - Replace `<file>` with a location to your `.zip` file, for example `./pax import C:\Downloads\All_The_Mods_6.zip`.
   - For importing, only `.zip` files in the Curseforge modpack structure are accepted. `.zip` files that contain complete minecraft profiles or `*.jar` files are unsupported.
