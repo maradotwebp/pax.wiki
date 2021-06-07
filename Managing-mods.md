@@ -14,6 +14,8 @@ Installing and uninstalling is simple.
 - **To remove an installed mod**, use the `./pax remove <name>` command.
   - This will search for an installed mod with the given name and uninstall it.
 
+In order to control which version of the mod is installed by Pax, you can use [version strategies](https://github.com/froehlichA/pax/wiki/Version-Strategies).
+
 > If you "add" a mod, their `.jar` file isn't directly downloaded - instead, the mod's Curseforge project & file id is written to the `manifest.json` file in your `modpack/` folder. The `.jar` files are only downloaded before the modpack is started for the first time. Don't worry: That's exactly what Curseforge expects when you upload a modpack, and launchers with support for importing `.zip` files can import your modpack easily.
 
 ## Displaying installed mods
