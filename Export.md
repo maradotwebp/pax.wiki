@@ -1,6 +1,6 @@
 ![pax export in action](https://i.imgur.com/YcjSji9.png)
 
-# Export
+# Exporting your modpack
 
 **If you've finished creating your modpack, you're able to export it** using the `./pax export` command. This will create a `.zip` file in an `.out/` directory in your project folder.
 
