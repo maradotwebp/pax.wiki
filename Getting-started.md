@@ -35,5 +35,4 @@ yourcreatedfolder/
 Pax has a comprehensive command reference viewable by `./pax --help` or `./pax <command> --help`.
 
 - **If you want to list/add/remove/update mods**, check out [Managing mods](https://github.com/froehlichA/pax/wiki/Managing-mods).
-- In order to get your pack out into the world, you'll need to export it to a `.zip` file.
-  - Use `./pax export` for that. The `.zip` file you'll find in `.out/` can be uploaded to Curseforge or used in any launcher that supports importing `.zip` files.
+- **How one can export their modpack** is explained on the [Export](https://github.com/froehlichA/pax/wiki/Export) page.
