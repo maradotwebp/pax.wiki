@@ -13,10 +13,10 @@ For example,
 would install JEI with the `recommended` strategy, and 
 
 ```
-./pax add Botania --strategy newest
+./pax update Botania --strategy newest
 ```
 
-would install Botania with the `newest` strategy.
+would update Botania with the `newest` strategy.
 
 ## Strategies
 
