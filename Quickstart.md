@@ -6,10 +6,12 @@
 
 ## Modpack Creation
 
-- Create a new folder and drop your Pax binary which you can get [here](https://github.com/froehlichA/pax/releases/latest) into it.
+- Create a new folder.
+- Navigate to the [Pax latest release page](https://github.com/froehlichA/pax/releases/latest).
+  - If you're using Windows, download the `pax-windows.zip` file und unzip the contents into your folder.
+  - On Linux, simply drop the `pax` binary into your folder.
 - Execute `./pax init` if you want to start a new modpack, or `./pax import <file>` if you want to import an existing one with a given `.zip` file.
   - Append the `--loader fabric` argument if you want your modpack to use the Fabric loader.
-  - **If you're using Windows, download the SSL certificate from [here](https://curl.se/ca/cacert.pem) and drop it into the same folder PAX is in.**
 
 > See [Getting Started](https://github.com/froehlichA/pax/wiki/Getting-started) for more information.
 
