@@ -10,6 +10,7 @@
 - Navigate to the [Pax latest release page](https://github.com/froehlichA/pax/releases/latest).
   - If you're using Windows, download the `pax-windows.zip` file und unzip the contents into your folder.
   - On Linux, simply drop the `pax` binary into your folder.
+- Start a terminal in your created folder.
 - Execute `./pax init` if you want to start a new modpack, or `./pax import <file>` if you want to import an existing one with a given `.zip` file.
   - Append the `--loader fabric` argument if you want your modpack to use the Fabric loader.
 
