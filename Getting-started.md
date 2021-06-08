@@ -2,12 +2,28 @@
 
 # Creating your modpack
 
-The first thing you wanna do with pax is choosing a location where you will store your modpack. Create a new folder and drop your downloaded version of Pax in there (get the latest release [here](https://github.com/froehlichA/pax/releases/latest)), so your directory structure looks like this:
+The first thing you wanna do with pax is choosing a location where you will store your modpack. Download the latest release of PAX from [here](https://github.com/froehlichA/pax/releases/latest) (if you're on Windows, download `pax-windows.zip`, on Linux download `pax`) and create a new folder where you put the contents of the zip file (on Windows) / the binary (on Linux).
+
+*On Windows*, your directory structure should look like this:
 
 ```
 yourcreatedfolder/
-└── pax (or pax.exe under Windows)
+├── cacert.pem
+├── libcrypto-1_1.dll
+├── libcrypto-1_1-x64.dll
+├── libssl-1_1.dll
+├── libssl-1_1-x64.dll
+└── pax.exe
 ```
+
+*And on Linux*, it is supposed to look like this:
+
+```
+yourcreatedfolder/
+└── pax
+```
+
+
 
 **If you're on Windows, you also might want to download the SSL certificate from [here](https://curl.se/ca/cacert.pem) and drop it into the folder next to PAX.**
 
