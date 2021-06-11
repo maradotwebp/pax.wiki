@@ -51,4 +51,8 @@ If you want to retrieve newer versions for your mod, you can simply update eithe
 - **For updating one specific installed mod**, use `./pax update <name>`.
 - **For updating ALL installed mods**, use `./pax upgrade`.
 
+Sometimes you might need to migrate to a new Minecraft version.
+
+- **To migrate to another Minecraft version for your pack (and set the forge version accordingly)**, use `./pax version <mc-version>`.
+
 In order to control which version of the mod is installed when updating/upgrading, you can use [version strategies](https://github.com/froehlichA/pax/wiki/Version-Strategies).
