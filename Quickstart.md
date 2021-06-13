@@ -25,7 +25,8 @@
   - A red `↑` next to a mod signifies that a newer version is available.
 - Use `./pax update <name>` to update a specific installed mod.
 - Use `./pax upgrade` to update ALL installed mods.
-- Use `./pax version <mc-version>` to set the Minecraft version of your pack (and update to the best forge version).
+- Use `./pax version <mc-version>` to set the Minecraft version of your pack (and update to the best loader version).
+  - Use `./pax remove jumploader` & `./pax version <mc-version> --loader fabric` to migrate from old Fabric modpacks disguised as Forge modpacks with Jumploader to true Fabric modpacks.
 
 > See [Mod Management](https://github.com/froehlichA/pax/wiki/Managing-mods) for more information.
 
