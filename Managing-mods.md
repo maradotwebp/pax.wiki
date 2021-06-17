@@ -8,8 +8,9 @@ Mods are the core feature of any modpack, and like any other Minecraft launcher 
 
 Installing and uninstalling is simple.
 
-- **To install a mod**, use the `./pax add <name>` command.
+- **To install a mod**, use the `./pax add <name>`, `./pax add <curseforge-url>` or `./pax add <projectid>` command.
   - This will search Curseforge for your mod with the given name and install it.
+  - The project ID of a mod is located in the "About Project" section on the curseforge page.
   - *Installing local mods directly from `*.jar` files is currently unsupported.*
 - **To remove an installed mod**, use the `./pax remove <name>` command.
   - This will search for an installed mod with the given name and uninstall it.
