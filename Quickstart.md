@@ -19,7 +19,8 @@
 ## Mod Management
 
 - Install a given mod with the `./pax add <name>` command.
-- Remove an installed mod with the `./pax remove <name` command.
+  - `./pax add <curseforge-url>` or `./pad add <projectid>` also works.
+- Remove an installed mod with the `./pax remove <name>` command.
 - Use `./pax ls` to display installed mods.
   - A red `•` next to a mod signifies that the mod is uncompatible.
   - A red `↑` next to a mod signifies that a newer version is available.
