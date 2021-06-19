@@ -51,3 +51,4 @@ Pax has a comprehensive command reference viewable by `./pax --help` or `./pax <
 - **If you want to list/add/remove/update mods**, check out [Managing mods](https://github.com/froehlichA/pax/wiki/Managing-mods).
 - **If you want to add config files or datapacks to your modpack**, drop it into the `overrides/` folder. For example, if you want to set a custom Botania config, you would drop the `botania-common.toml` into `modpack/overrides/config/`.
 - **How one can export their modpack** is explained on the [Export](https://github.com/froehlichA/pax/wiki/Export) page.
+- **If you want PAX to automatically upload your modpack to Curseforge**, read about [Automatic releases](https://github.com/froehlichA/pax/wiki/Automatic-releases).
