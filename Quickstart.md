@@ -36,3 +36,9 @@
 - Use `./pax export` to export your modpack to a `.zip` file.
 
 > See [Export](https://github.com/froehlichA/pax/wiki/Export) for more information.
+
+## Automatic Releases
+
+- If you tag a commit with `v*` (for example `v1.0.0` or `v2.3.4-alpha`), Pax will automatically build your modpack and release it on Github (works out of the box) and Curseforge (some configuration needed).
+
+> See [Automatic Releases](https://github.com/froehlichA/pax/wiki/Automatic-releases) for more information.
