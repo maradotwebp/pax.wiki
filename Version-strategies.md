@@ -20,6 +20,7 @@ would update Botania with the `newest` strategy.
 
 ## Strategies
 
+- `stable`: PAX will install/update to the latest *release* version of this mod for your current modpack version.
 - `recommended`: PAX will install/update to the latest version of this mod for your current modpack version.
   - If your modpack version is `1.16.1`, PAX will install the newest version that is compatible with `1.16.1`.
 - `newest`: PAX will install/update to the latest version of this mod for the current *minor* minecraft version.
