@@ -1,6 +1,6 @@
 # How to control what mod version to install
 
-When you tell Pax to add or update a mod, Pax needs to figure out the best version that is both compatible with your modpack, your Minecraft version and your specified loader. Pax has two methods for selecting which version to install: The `recommended` strategy (default), and the `newest` strategy. 
+When you tell Pax to add or update a mod, Pax needs to figure out the best version that is both compatible with your modpack, your Minecraft version and your specified loader. Pax has three methods for selecting which version to install: The `recommended` strategy (default), the `stable` strategy, and the `newest` strategy. 
 
 **When using the `./pax add`, `./pax update` or `./pax upgrade` command, you can select the strategy Pax uses** by using the `-s` or `--strategy` argument.
 
