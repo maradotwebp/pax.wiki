@@ -2,7 +2,7 @@
 
 # Exporting your modpack
 
-**If you've finished creating your modpack, you're able to export it** using the `./pax export` command. This will create a `.zip` file in an `.out/` directory in your project folder.
+**If you've finished creating your modpack, you're able to export it** using the `./pax export` command. This will create a `.zip` file in an `.out/` directory in your project folder. (You can also specify a custom output path with `./pax export <path>`.)
 
 ## Distribution
 
