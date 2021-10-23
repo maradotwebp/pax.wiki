@@ -58,11 +58,18 @@ If you want to retrieve newer versions for your mod, you can simply update eithe
 - **For updating one specific installed mod**, use `./pax update <name>`.
 - **For updating ALL installed mods**, use `./pax upgrade`.
 
+In order to control which version of the mod is installed when updating/upgrading, you can use [version strategies](https://github.com/froehlichA/pax/wiki/Version-Strategies).
+
+If you want a specific mod to remain on its current version and not be affected by updates or upgrades, you can pin it.
+
+- **To pin a mod to its current version**, use `./pax pin <name>`.
+- **To unpin a pinned mod**, just use `./pax pin <name>` again.
+
+## Update minecraft version
+
 Sometimes you might need to migrate to a new Minecraft version.
 
 - **To migrate to another Minecraft version for your pack (and set the loader version accordingly)**, use `./pax version <mc-version>`.
   - **You can also switch to another loader.** Curseforge now supports Fabric modpacks directly, so for modpacks that still use Jumploader to load Fabric mods in Forge modpacks, you can do:
     - `./pax remove jumploader`
     - `./pax version <mc-version> --loader fabric`, which will change your loader from Forge to Fabric
-
-In order to control which version of the mod is installed when updating/upgrading, you can use [version strategies](https://github.com/froehlichA/pax/wiki/Version-Strategies).
