@@ -70,6 +70,7 @@ If you want a specific mod to remain on its current version and not be affected 
 Sometimes you might need to migrate to a new Minecraft version.
 
 - **To migrate to another Minecraft version for your pack (and set the loader version accordingly)**, use `./pax version <mc-version>`.
+  - Pax automatically chooses the **recommended version of Forge**. If you need the latest one, use `./pax version <mc-version> --latest`.
   - **You can also switch to another loader.** Curseforge now supports Fabric modpacks directly, so for modpacks that still use Jumploader to load Fabric mods in Forge modpacks, you can do:
     - `./pax remove jumploader`
     - `./pax version <mc-version> --loader fabric`, which will change your loader from Forge to Fabric
