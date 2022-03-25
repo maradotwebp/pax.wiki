@@ -14,3 +14,9 @@ WELCOME TO THE PAX WIKI!
 ***
 
 - **The command reference is available** with the `./pax --help` and `./pax <command> --help` commands.
+
+## FAQ
+
+*I'm behind a proxy!**
+
+You can use the `https_proxy` or `http_proxy` environment variables to route traffic through your proxy.
