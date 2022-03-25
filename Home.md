@@ -17,6 +17,6 @@ WELCOME TO THE PAX WIKI!
 
 ## FAQ
 
-*I'm behind a proxy!**
+### I'm behind a proxy!
 
 You can use the `https_proxy` or `http_proxy` environment variables to route traffic through your proxy.
