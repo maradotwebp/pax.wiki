@@ -18,6 +18,8 @@
 
 ## Mod Management
 
+> Information retrieved from Curseforge is cached locally on disk & updated automatically. To purge the cache, execute `./pax cache purge`.
+
 - Install a given mod with the `./pax add <name>` command.
   - `./pax add <curseforge-url>` or `./pad add <projectid>` also works.
 - Remove an installed mod with the `./pax remove <name>` command.
